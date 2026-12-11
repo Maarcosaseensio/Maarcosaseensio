@@ -23,7 +23,7 @@ Estudiante de **1º del Grado Superior de Desarrollo de Aplicaciones Web (DAW)**
 ## 📁 Proyectos
 
 - **[Nombre del proyecto]**: breve descripción de una línea. [Enlace al repositorio]
-- **Ejercicios de MySQL (jardinería)**: prácticas de gestión de usuarios, roles y permisos sobre una base de datos de ejemplo. [Enlace si lo subes]
+- **Ejercicios de MySQL **: prácticas de gestión de usuarios, roles y permisos sobre una base de datos de ejemplo.
 
 ##  Qué busco
 
