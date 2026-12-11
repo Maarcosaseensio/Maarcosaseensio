@@ -1,19 +1,10 @@
-<img width="1000" height="14" alt="00-divisor" src="https://github.com/user-attachments/assets/52099a3b-91e9-4a99-9904-2b03cc72f853" />
-<img width="1000" height="450" alt="01-hero" src="https://github.com/user-attachments/assets/39a6b167-0f99-48e6-bae1-d679cb843905" /><img width="200" height="56" alt="boton-linkedin" src="https://github.com/user-attachments/assets/2c35e73a-c8b3-4b6e-abd2-498b3d9cb86a" />
-<img width="200" height="56" alt="boton-correo" src="https://github.com/user-attachments/assets/c305298e-0c91-40ae-ba56-33aa6981ecfc" />
+
+<img width="1000" height="450" alt="01-hero" src="https://github.com/user-attachments/assets/39a6b167-0f99-48e6-bae1-d679cb843905" />
 <img width="1000" height="580" alt="formacion" src="https://github.com/user-attachments/assets/ce77e656-d8eb-471d-91c2-3cfcd23540b0" />
 <img width="1000" height="380" alt="experiencia" src="https://github.com/user-attachments/assets/9c344201-d1a8-41b0-97aa-d7b509f343e1" />
 <img width="440" height="112" alt="contacto-linkedin" src="https://github.com/user-attachments/assets/ae38a905-ed3f-4dfe-977e-5a38efe46d35" />
 <img width="440" height="112" alt="contacto-correo" src="https://github.com/user-attachments/assets/dd0b8240-40fe-44df-90f1-7adc2ea67210" />
 <img width="1000" height="360" alt="tecnologias" src="https://github.com/user-attachments/assets/037964d0-ade1-4f06-a59c-9fffa4ae4479" />
-<img width="1000" height="392" alt="perfil" src="https://github.com/user-attachments/assets/099b3f36-45dd-4359-8542-3adc6b3fe073" />
-<img width="1000" height="450" alt="hero" src="https://github.com/user-attachments/assets/c82ce887-76d7-4d9d-a5d4-a3a19499e5d3" />
+
 <img width="1000" height="14" alt="divisor" src="https://github.com/user-attachments/assets/d466ea01-dce0-4f69-ad2e-f7552dfc32be" />
 <img width="1000" height="400" alt="aportar" src="https://github.com/user-attachments/assets/7ce0bfd3-bcab-4670-8436-6da2f72e3bd7" />
-<img width="440" height="112" alt="08-contacto-correo" src="https://github.com/user-attachments/assets/81005722-5f60-402e-b3ab-e3526aa1e774" />
-<img width="440" height="112" alt="07-contacto-linkedin" src="https://github.com/user-attachments/assets/a32384e4-8efe-420e-a6a2-9551500e5e0c" />
-<img width="1000" height="360" alt="06-tecnologias" src="https://github.com/user-attachments/assets/406e896d-5c55-4723-aa6e-7a78b096c653" />
-<img width="1000" height="400" alt="05-aportar" src="https://github.com/user-attachments/assets/d2401804-07c8-4be2-bf97-e748c0ca4083" />
-<img width="1000" height="380" alt="04-experiencia" src="https://github.com/user-attachments/assets/519ca4f3-79ac-4edd-8975-705fcb37e4f9" />
-<img width="1000" height="580" alt="03-formacion" src="https://github.com/user-attachments/assets/d61a5bbe-27cb-4773-9028-5c8a187db9c4" />
-<img width="1000" height="392" alt="02-perfil" src="https://github.com/user-attachments/assets/9828eb8d-c52d-4c10-ad5a-deaecc29b37c" />
