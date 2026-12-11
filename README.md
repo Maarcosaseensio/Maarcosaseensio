@@ -1,8 +1,8 @@
-# 👋 ¡Hola! Soy [Tu nombre]
+#  ¡Hola! Soy Marcos
 
 Estudiante de **1º del Grado Superior de Desarrollo de Aplicaciones Web (DAW)** en [nombre de tu centro], [ciudad]. Me estoy formando como desarrollador web y busco mis primeras prácticas para aprender en un entorno profesional real.
 
-## 🌱 Ahora mismo estoy aprendiendo
+##  Ahora mismo estoy aprendiendo
 
 - Bases de datos con **MySQL** (consultas, usuarios, roles y permisos)
 - [HTML y CSS]
@@ -10,7 +10,7 @@ Estudiante de **1º del Grado Superior de Desarrollo de Aplicaciones Web (DAW)**
 - [Java / PHP / otro lenguaje que estés dando]
 - Control de versiones con **Git y GitHub**
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -25,11 +25,11 @@ Estudiante de **1º del Grado Superior de Desarrollo de Aplicaciones Web (DAW)**
 - **[Nombre del proyecto]**: breve descripción de una línea. [Enlace al repositorio]
 - **Ejercicios de MySQL (jardinería)**: prácticas de gestión de usuarios, roles y permisos sobre una base de datos de ejemplo. [Enlace si lo subes]
 
-## 🎯 Qué busco
+##  Qué busco
 
 Realizar mis prácticas de 100 horas en una empresa donde pueda aprender, colaborar en un equipo y aportar con ganas de mejorar cada día.
 
 ## 📫 Contacto
 
-- LinkedIn: [tu enlace]
-- Email: [tu correo]
+- LinkedIn:https://www.linkedin.com/in/marcos-asensio/
+- Email: m.asensio2008@gmail.com
